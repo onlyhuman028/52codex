@@ -2,7 +2,7 @@
 status: published
 category: 用法技巧
 title: 19 如何验证是否可用谷歌Antigravity（反重力）
-description: 想用谷歌 Antigravity（反重力），先用免费账号验证能否正常登录和对话，再考虑付费。本文从会员权益讲起，按下载安装、网络报错、账号验证、扫码验证到实际对话的顺序，整理操作步骤，并说明 Pro 试用、学生优惠与付费会员的区别。
+description: 想用谷歌 Antigravity（反重力），先用免费账号验证能否正常登录和对话，再考虑付费。本文从会员权益讲起，按下载安装、网络报错、账号验证、扫码验证到实际对话的顺序，整理验证步骤。
 tags: [新手入门, Vibe Coding]
 level: 1
 date: 2026-12-02
