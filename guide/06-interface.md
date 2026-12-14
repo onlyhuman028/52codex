@@ -86,13 +86,15 @@ Plus 有5小时额度，Pro用户不受5小时额度限制。
 | 模型          | 适合任务                                           |
 | ------------- | -------------------------------------------------- |
 | GPT-6.2 Sol   | 日常编码、写作和多步骤任务，**普通任务优先选它**   |
-| GPT-6.2 Astra | 跨多个文件或系统的复杂项目，需要深入分析和完整验证 |
+| GPT-6.3 Astra | 跨系统排查问题、设计复杂页面、分析音视频 |
 | GPT-6.1 Terra | 理解截图、图表，或操作浏览器和桌面应用             |
 | GPT-6 Luna    | 目标明确的小修改、提取、分类和批量重复任务         |
 
 普通任务可以先用 GPT-6.2 Sol 和中等推理强度。只有遇到复杂项目、跨系统排查或多个原因需要比较时，再切换到 Astra 或提高推理强度。
 
-来源：[OpenAI 模型选择指南](https://developers.openai.com/api/docs/guides/model-selection)。
+如果看到 Power 滑块，打开 Advanced 就能选择具体模型。
+
+来源：[OpenAI Codex 模型选择指南](https://developers.openai.com/codex/models/)。
 
 ## 权限选项怎么选
 
@@ -117,7 +119,7 @@ Codex 的权限决定它能不能动你的文件、运行命令、操作电脑�
 
 Fast 快速模式会加快生成速度，也会更快消耗额度。
 
-GPT-6.2 Astra 和 GPT-6.2 Sol 使用 Fast 时，订阅内额度和购买点数都按标准模式的 2 倍消耗。其他模型的倍数可能不同，以当前官方说明为准。
+GPT-6.3 Astra 和 GPT-6.2 Sol 使用 Fast 时，订阅内额度和购买点数都按标准模式的 2 倍消耗。其他模型的倍数可能不同，以当前官方说明为准。
 
 来源：[OpenAI 速度模式说明](https://learn.chatgpt.com/docs/agent-configuration/speed)。
 
@@ -131,7 +133,7 @@ GPT-6.2 Astra 和 GPT-6.2 Sol 使用 Fast 时，订阅内额度和购买点数�
 
 ## 智能等级（推理强度）怎么选
 
-智能等级包括轻、中、高、极高、Max 和 Ultra。可选项取决于模型、套餐和设置。
+智能等级包括轻、中、高、极高、Max、Ultra 和 Persistent。可选项取决于模型、套餐和设置。
 
 <img src="./assets/06-interface/a013c3142418cdf6ffb2787cc24641b9a850d56b.png" title="" alt="" width="451" />
 
@@ -146,6 +148,7 @@ GPT-6.2 Astra 和 GPT-6.2 Sol 使用 Fast 时，订阅内额度和购买点数�
 | 高        | 多文件修改、复杂排查、项目规划 | 较高                   |
 | 极高、max | 复杂系统设计、长任务、困难问题 | 最高                   |
 | Ultra     | 可拆分给多个子代理的大任务     | 随任务和子代理用量变化 |
+| Persistent | 让 GPT-6.3 Astra 连续完成排查、修复、测试等多个阶段 | 随任务而定 |
 
 提高推理水平通常会增加耗时和消耗。普通任务用中等或高就够了。
 

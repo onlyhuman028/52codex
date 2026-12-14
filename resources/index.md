@@ -7,17 +7,16 @@ description: 汇总 Codex 官方入口、社区项目、学习资料和推荐工
 
 Codex 相关的优质资源汇总，持续更新。
 
-::: tip 最新消息：GPT-6.2 Astra 和 Sol 发布
-OpenAI 已于 2026 年 11 月 17 日发布 GPT-6.2 Astra 和 GPT-6.2 Sol，并在 ChatGPT Work、Codex 和 API 中提供。
+::: tip 最新消息：GPT-6.3 Astra 发布
+OpenAI 于 2026 年 12 月 11 日开始向 ChatGPT、Codex 和 API 用户推送 GPT-6.3 Astra。
 
-Astra 适合要求高、需要深入处理的项目；Sol 适合日常编码、写作和多步骤任务。
-
-来源：[OpenAI GPT-6.2 发布说明](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)。
+GPT-6.3 Astra 支持直接分析音视频。比如，你可以把软件操作录屏交给它，让它按顺序整理出操作步骤。日常编码和写作仍可选 GPT-6.2 Sol。
 :::
 
 
 ## 官方资源
 
+- [GPT-6.3 Astra 发布说明](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra) — 模型选择和音视频理解示例
 - [GPT-6.2 Astra 和 Sol 发布说明](https://openai.com/index/introducing-gpt-6-2-astra-sol/) — OpenAI 官方发布页
 - [Codex 官网](https://openai.com/codex) — 下载、介绍、更新日志
 - [Codex 官方X账号](https://x.com/OpenAIDevs) —  Codex 官方更新

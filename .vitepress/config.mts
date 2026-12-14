@@ -38,6 +38,8 @@ const siteKeywords = [
   'Codex 自动化',
   'Codex 插件',
   'Codex 心法',
+  'GPT-6.3 Astra',
+  'GPT-6.2 Sol',
   'GPT-6.1 Sol',
   'GPT-6 Astra',
   'GPT-6 Sol',
