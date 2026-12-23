@@ -142,7 +142,11 @@ test('GitHub uses Chinese descriptions, recent updates and cumulative stars with
     ? response({ items: [repo('u/low', 10), repo('u/high', 1000), repo('u/old', 10000, { pushed_at: date(200) }),
       repo('u/english', 10000, { description: 'Codex tutorial' })] }) : response({})
   const github = (await groups()).find((group) => group.source === 'GitHub')
-  assert.deepEqual(github.items.map((item) => item.href), ['https://github.com/u/high', 'https://github.com/u/low'])
+  assert.deepEqual(github.items.map((item) => item.href), ['https://github.com/u/high', 'https://github.com/u/low', 'https://github.com/op7418/guizang-game-skill'])
+  const pinned = getFallbackHotGroups().find(group => group.source === 'GitHub').items[2]
+  assert.equal(pinned.href, github.items[2].href)
+  const live = { ...github, items: [{ ...pinned, publishedAt: date() }, ...github.items] }
+  assert.deepEqual(mergeHotGroups([live]).find(group => group.source === 'GitHub').items, github.items)
   assert.match(github.items[0].meta, /累计/)
 })
 

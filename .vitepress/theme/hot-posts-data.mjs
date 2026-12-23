@@ -53,11 +53,11 @@ const historicalGroups = [
         href: 'https://github.com/Ivesfsy/Codex'
       },
       {
-        title: 'OpenAI Cookbook：用 Codex SDK 构建代码审查工作流',
-        author: 'openai',
-        avatar: 'https://github.com/openai.png?size=64',
-        meta: 'GitHub · 官方案例',
-        href: 'https://github.com/openai/openai-cookbook/blob/main/examples/codex/build_code_review_with_codex_sdk.md'
+        title: '歸藏 Game Skill：用 Codex 制作浏览器 3D 动作游戏',
+        author: 'op7418',
+        avatar: 'https://github.com/op7418.png?size=64',
+        meta: 'GitHub · 游戏开发',
+        href: 'https://github.com/op7418/guizang-game-skill'
       }
     ]
   },
@@ -175,6 +175,15 @@ export function mergeHotGroups(groups, now = Date.now()) {
       && typeof item.title === 'string' && /[\u3400-\u9fff]/.test(item.title)
       && typeof item.meta === 'string' && safeHref(item.href) && isRecent(item.publishedAt, now)
       && (item.author === undefined || typeof item.author === 'string')).slice(0, 3)
+    if (fallback.source === 'GitHub') {
+      const pinned = fallback.items[2]
+      const recent = items.filter(item => item.href.toLowerCase().replace(/\/$/, '') !== pinned.href).slice(0, 2)
+      if (!recent.length) return withFallbackReason(fallback, 'no-content')
+      const fill = fallback.items.slice(0, 2).filter(item => !recent.some(post => post.href === item.href))
+      return { ...fallback, status: 'live', reason: '', keyword: 'Codex 中文项目 · 近期更新与人工精选',
+        notice: '', items: [...recent, ...fill.slice(0, 2 - recent.length),
+          { ...pinned, meta: pinned.meta.replace('历史精选', '人工精选') }] }
+    }
     if (!items.length) return withFallbackReason(fallback, 'no-content')
     return { ...fallback, status: 'live', reason: '', keyword: typeof group.keyword === 'string' ? group.keyword : 'Codex · 最近 7 天',
       moreHref: safeHref(group.moreHref) ? group.moreHref : fallback.moreHref, notice: '', items }
