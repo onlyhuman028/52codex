@@ -1,14 +1,14 @@
 ---
 status: published
-title: 08 Codex 项目与对话
+title: 09 Codex 项目与对话
 description: 讲清楚 Codex 里的项目、线程和项目记忆分别是什么，什么时候新建项目，什么时候新开线程，以及删除项目后本地文件是否还在。
 tags: [Codex, 新手入门, 项目规范]
-order: 8
+order: 9
 level: 1
 date: 2026-06-02
 ---
 
-# 08 Codex 项目与对话：新手怎么管理项目和线程
+# 09 Codex 项目与对话：新手怎么管理项目和线程
 
 刚开始用 Codex 时，很多人会把“项目”和“对话”混在一起。
 

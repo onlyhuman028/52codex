@@ -17,18 +17,18 @@ const historicalGroups = [
         href: 'https://x.com/thsottiaux/status/2115850175868727621'
       },
       {
-        title: '用 Codex + GPT-6.1 Sol 制作 Motion Video：实操教程',
-        author: '李岳（@liyue_ai）',
-        avatar: '/images/authors/liyue-ai.jpg',
-        meta: 'X 原帖 · 2026-10-02 · 人工精选',
-        href: 'https://x.com/liyue_ai/status/2105937541732200691'
+        title: '用 GPT-6.3 Astra 复原圆明园的完整工作流',
+        author: '数字生命卡兹克（@Khazix0918）',
+        avatar: '/images/authors/khazix0918.jpg',
+        meta: 'X 原帖 · 2026-12-18 · 人工精选',
+        href: 'https://x.com/Khazix0918/status/2133770464149623120'
       },
       {
-        title: '万字长文｜Codex 从入门到精通',
-        author: 'Miles Ma（@miles_mazy）',
-        avatar: '/images/authors/miles-mazy.jpg',
-        meta: 'X 原帖 · 2026-08-23 · 人工精选',
-        href: 'https://x.com/miles_mazy/status/2091339513134010554'
+        title: '从零用上 GPT-6.3 Astra：ChatGPT 和 Codex 视频教程',
+        author: '大表哥（@holdonyourrope）',
+        avatar: '/images/authors/holdonyourrope.jpg',
+        meta: 'X 原帖 · 2026-12-21 · 人工精选',
+        href: 'https://x.com/holdonyourrope/status/2134851407446761646'
       }
     ]
   },

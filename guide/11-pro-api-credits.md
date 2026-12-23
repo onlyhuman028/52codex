@@ -1,16 +1,16 @@
 ---
 status: published
-title: 11 Pro 额度翻倍+免费API领取说明
+title: 12 Pro 额度翻倍+免费API领取说明
 description: 了解 ChatGPT Pro 各档的 Codex 额度和快速模式的消耗差异。付费订阅满 7 天后，按步骤从 ChatGPT 账单页关联同邮箱下的 API 组织，领取随订阅附赠的 API 额度，并到 API 平台查看到账金额和有效期。
 tags: [Codex, 新手入门]
 level: 1
-date: 2026-11-02
+date: 2026-12-14
 author: 原文整理
 authorLink: https://blog-er7.pages.dev/posts/20261008-oldgptpro/
-order: 11
+order: 12
 ---
 
-# 11 Pro 额度翻倍+免费API领取说明
+# 12 Pro 额度翻倍+免费API领取说明
 
 2026年10月28日，Codex 在 X 上发了一条。
 

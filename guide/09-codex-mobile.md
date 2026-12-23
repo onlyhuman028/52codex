@@ -1,14 +1,14 @@
 ---
 status: published
-title: 09 Codex 怎么连接手机？
+title: 10 Codex 怎么连接手机？
 description: Codex 手机远程连接，是让手机连接正在运行 Codex 的电脑。  
 tags: [Codex, 新手入门]
-order: 9
+order: 10
 level: 1
 date: 2026-10-08
 ---
 
-# 09 Codex 怎么连接手机？
+# 10 Codex 怎么连接手机？
 
 手机远程，是把正在运行 Codex 的电脑连到手机上。
 

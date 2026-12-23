@@ -1,11 +1,12 @@
 ---
 title: 资源集锦
+date: 2026-12-14
 description: 汇总 Codex 官方入口、社区项目、学习资料和推荐工具，方便新手快速找到下载、文档、教程、插件和相关中文资源。
 ---
 
 # 资源集锦
 
-Codex 相关的优质资源汇总，持续更新。
+Codex 相关的优质资源汇总，更新于 {{ String($frontmatter.date).slice(0, 10) }}。
 
 ::: tip 最新消息：GPT-6.3 Astra 发布
 OpenAI 于 2026 年 12 月 11 日开始向 ChatGPT、Codex 和 API 用户推送 GPT-6.3 Astra。

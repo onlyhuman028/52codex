@@ -36,8 +36,8 @@ async function groups(env = {}) {
 
 const curatedLinks = [
   'https://x.com/thsottiaux/status/2115850175868727621',
-  'https://x.com/liyue_ai/status/2105937541732200691',
-  'https://x.com/miles_mazy/status/2091339513134010554'
+  'https://x.com/Khazix0918/status/2133770464149623120',
+  'https://x.com/holdonyourrope/status/2134851407446761646'
 ]
 
 test('X shows the three manual selections in editorial order even offline', async () => {

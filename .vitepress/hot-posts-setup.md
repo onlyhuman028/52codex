@@ -8,16 +8,16 @@ X 栏改为人工选定的三篇原帖，内容维护在 `.vitepress/theme/hot-p
 
 - 按人工选入顺序展示，不自动替换、重新排序或按 7 天淘汰。
 - 卡片明确标注“人工精选”，不显示“最近 7 天”“本周热度”或接口失败提示。
-- 标题为中文编辑标题，作者和日期通过 X 的公开嵌入信息核实（嵌入日期采用 UTC）。第三篇标题同时参考链接对应的公开转载。没有核实的浏览、点赞等数字不展示。
+- 标题为中文编辑标题，作者和日期根据 X 公开帖文信息核实，日期采用 UTC。没有核实的浏览、点赞等数字不展示。
 - 前后端共用这一份精选。收到旧 API 或 CDN 数据时，前端仍保留当前人工选定的三篇。
 - `/api/hot-posts` 不再调用 X 官方搜索或 SocialData。旧 `X_PROVIDER`、`SOCIALDATA_API_KEY`、`X_BEARER_TOKEN`、`X_SEARCH_QUERY` 和固定 ID 配置不再用于 X 栏，不需要为它新增或更换密钥。
 - “查看更多”提供通用 Codex 搜索入口，不用固定日期限制人工精选。
 
 当前选入：
 
-1. https://x.com/thsottiaux/status/2106845241357824205
-2. https://x.com/liyue_ai/status/2105937541732200691
-3. https://x.com/miles_mazy/status/2091339513134010554
+1. https://x.com/thsottiaux/status/2115850175868727621
+2. https://x.com/Khazix0918/status/2133770464149623120
+3. https://x.com/holdonyourrope/status/2134851407446761646
 
 ## 其他平台
 
